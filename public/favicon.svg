@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="96" fill="#5B2A8E" />
+  <g fill="#FFFFFF">
+    <!-- Top-left wrap band + Isometric A + Bottom-right wrap band -->
+    <path
+      fill-rule="evenodd"
+      d="M 100 24 L 115 33 L 64 62 L 64 68 L 93 85 L 93 130 L 152 96 L 152 112 L 100 142 L 77 129 L 77 104 L 64 96 L 64 121 L 48 112 L 48 54 Z M 64 76 L 64 88 L 77 95 L 77 83 Z"
+    />
+    <!-- Isometric H on right face -->
+    <path
+      d="M 124 38 L 152 54 L 152 88 L 136 97 L 136 74 L 114 87 L 114 110 L 99 119 L 99 58 L 114 49 L 114 71 L 136 58 L 136 52 L 115 40 Z"
+    />
+  </g>
+  <defs>
+    <path id="favArc" d="M 28 125 A 77 77 0 0 0 172 125" />
+  </defs>
+  <text
+    fill="#FFFFFF"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+    font-size="20"
+    font-weight="700"
+    letter-spacing="0.4"
+  >
+    <textPath href="#favArc" startOffset="50%" text-anchor="middle">Path to Cure</textPath>
+  </text>
+</svg>
